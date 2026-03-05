@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OpenAI Response Schema",
+  "type": "object",
+  "properties": {
+    "intent": {
+      "type": "string",
+      "enum": ["create_lead", "consultation", "unknown"]
+    },
+    "client_name": { "type": "string" },
+    "phone": { "type": "string" },
+    "dates": { "type": "string" },
+    "object_id": { "type": "string" },
+    "budget": { "type": "string" },
+    "comment": { "type": "string" }
+  },
+  "required": ["intent", "client_name", "phone", "dates", "object_id", "budget", "comment"],
+  "additionalProperties": false
+}
